@@ -1,7 +1,8 @@
 def greet(name):
 	return f"Hello, {name}!"
 
-print(greet("Developer"))
+<<<<<<< HEAD
+print(greet("Tarun"))
 
 def multiply(a,b):
 	return a*b
